@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+  <!-- Circular Outline -->
+  <circle cx="12" cy="12" r="10" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  
+  <!-- Info Dot -->
+  <circle cx="12" cy="7.5" r="1.25" fill="#FFFFFF" />
+  
+  <!-- Info Stem -->
+  <path d="M12 10v6.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+</svg>

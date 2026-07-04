@@ -1,0 +1,51 @@
+.player {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #111; /* Adds a nice dark cinematic background */
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.player img {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    width: 40px; /* Reduced slightly so it doesn't look overwhelming */
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.player img:hover {
+    transform: scale(1.1); /* Subtle hover effect for your back arrow */
+}
+
+.player iframe {
+    border-radius: 12px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5); /* Gives the video depth */
+}
+
+/* --- FIX AND STRUCTURE HERE --- */
+.player-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Pushes items evenly across the width */
+    width: 90%; /* CHANGED from 90px to 90% to match the iframe width */
+    margin-top: 20px; /* Adds clean spacing below the video */
+    color: #fff;
+    font-family: sans-serif;
+}
+
+.player-info p {
+    margin: 0;
+    font-size: 1rem;
+    color: #e0e0e0;
+}
+
+/* Makes the labels look sharp and bold */
+.player-info p strong {
+    color: #e50914; /* Red accent color, feel free to change */
+    margin-right: 5px;
+}

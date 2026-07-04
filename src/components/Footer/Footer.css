@@ -1,0 +1,186 @@
+.footer {
+  background-color: #000;
+  padding: 60px 4% 40px;
+  border-top: 1px solid #222;
+}
+
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.callout {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.phone {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.phone:hover {
+  color: var(--text-primary);
+}
+
+/* Social icons row */
+.socialList {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+  list-style: none;
+  padding: 0;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+  font-size: 16px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.socialLink:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.linkGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px 24px;
+  margin-bottom: 28px;
+  list-style: none;
+  padding: 0;
+}
+
+.link {
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: color 0.2s, text-decoration 0.2s;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.link:hover {
+  color: var(--text-primary);
+}
+
+/* Language dropdown */
+.langDropdown {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.langBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--text-secondary);
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.langBtn:hover {
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+}
+
+.langIcon {
+  font-size: 18px;
+}
+
+.arrowIcon {
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.arrowOpen {
+  transform: rotate(180deg);
+}
+
+.langMenu {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 0;
+  min-width: 130px;
+  background-color: rgba(0, 0, 0, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  overflow: hidden;
+  animation: fadeUp 0.15s ease;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.langOption {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.langOption:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.activeLang {
+  color: var(--text-primary);
+}
+
+.region {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.recaptcha {
+  font-size: 11px;
+  color: #757575;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.learnMore {
+  color: #0071eb;
+  text-decoration: underline;
+}
+
+.learnMore:hover {
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .linkGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .linkGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
