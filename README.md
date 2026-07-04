@@ -23,7 +23,7 @@ A responsive Netflix clone built with React, Firebase Authentication, and TMDB A
 
 1. Clone the repository
 ```bash
-   git clone https://github.com/your-username/netflix-clone.git
+   git clone https://github.com/rubeenabadhi/Netflix-clone.git
 ```
 
 2. Install dependencies
@@ -40,7 +40,17 @@ A responsive Netflix clone built with React, Firebase Authentication, and TMDB A
 
 ## Screenshots
 
-*(Add screenshots of your app here)*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4a61f3eb-b0cb-406b-93fd-48b01466b25e" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/73026fc0-6a60-4fa9-b237-50ab96408ab8" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/988627e2-4d4e-426e-9f61-6cebb0805875" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/edc992c4-40a9-44a9-8041-de5e7c0042a9" />
+
+
+
+
 
 ## License
 
